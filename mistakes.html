@@ -6,8 +6,11 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <title>Learn about desserts</title>
     <style>
-      a:focus {
-        outline: none;
+      a:hover {
+        color: oklch(51.8% 0.253 323.949);
+      }
+      a:active {
+        outline: 2px solid oklch(45.2% 0.211 324.591);
       }
     </style>
   </head>
@@ -136,21 +139,21 @@
             <a
               class="underline text-fuchsia-800 hover:no-underline"
               href="https://example.com/aldi"
-              >Aldi</a
+              >Visit Aldi</a
             >
           </li>
           <li>
             <a
               class="underline text-fuchsia-800 hover:no-underline"
               href="https://example.com/carrefour"
-              >Carrefour</a
+              >Visit Carrefour</a
             >
           </li>
           <li>
             <a
               class="underline text-fuchsia-800 hover:no-underline"
               href="https://example.com/kroger"
-              >Kroger</a
+              >Visit Kroger</a
             >
           </li>
         </ul>
@@ -166,7 +169,7 @@
         </p>
 
         <ul class="flex justify-evenly gap-4 flex-wrap">
-          <li class="shadow-pink-200 shadow-md rounded-3xl md:basis-1/4 grow">
+          <li class="shadow-pink-200 hover:shadow-pink-600 shadow-md rounded-3xl md:basis-1/4 grow">
             <img
               class="rounded-t-3xl h-40 w-full object-contain bg-black"
               src="https://tscpl.org/wp-content/uploads/2015/04/cookiehero.png.png"
@@ -177,12 +180,12 @@
               <a
                 class="underline text-fuchsia-800 hover:no-underline text-right mt-4"
                 href="https://www.pbs.org/food/recipes/cookie-monster-cupcakes/"
-                >Recipe</a
+                >Cookie Monster Cupcakes Recipe</a
               >
             </div>
           </li>
 
-          <li class="shadow-pink-200 shadow-md rounded-3xl md:basis-1/4 grow">
+          <li class="shadow-pink-200 hover:shadow-pink-600 shadow-md rounded-3xl md:basis-1/4 grow">
             <img
               class="rounded-t-3xl h-40 w-full object-contain bg-black"
               src="https://www.wayofcats.com/blog/wp-content/uploads/2009/10/ifixedit.jpg"
@@ -193,12 +196,12 @@
               <a
                 class="underline text-fuchsia-800 hover:no-underline text-right mt-4"
                 href="https://www.yummly.com/recipe/The-BEST-Chocolate-Chip-Cookies-2639812?prm-v1"
-                >Recipe</a
+                >The BEST Chocolate Chip Cookies Recipe</a
               >
             </div>
           </li>
 
-          <li class="shadow-pink-200 shadow-md rounded-3xl md:basis-1/4 grow">
+          <li class="shadow-pink-200 hover:shadow-pink-600 shadow-md rounded-3xl md:basis-1/4 grow">
             <img
               class="rounded-t-3xl h-40 w-full object-contain bg-black"
               src="https://lvphotoblog.com/wp-content/uploads/2021/01/baking-fail.jpg"
@@ -209,7 +212,7 @@
               <a
                 class="underline text-fuchsia-800 hover:no-underline text-right mt-4"
                 href="https://www.notonthehighstreet.com/honeywellbakes/product/teddy-bear-bun-baking-kit?referredBy=search"
-                >Recipe</a
+                >Check out Honeywell's Teddy Bear Bun Baking Kit here</a
               >
             </div>
           </li>
